@@ -127,6 +127,11 @@ a.card:hover .img img,a.img:hover img{transform:scale(1.03)}
 .card .meta span{color:var(--muted)}
 .card p{margin-top:6px;font-size:14px;color:var(--ink);max-width:460px}
 .card .chips{margin-top:10px;color:var(--muted);font-size:12.5px}
+.card .img.type{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#000;color:#fff;border-color:#000;text-decoration:none}
+.card .img.type b{font-weight:400;font-size:clamp(40px,6vw,64px);letter-spacing:-.05em;line-height:1}
+.card .img.type span{font-size:12.5px;color:#bdbdbd}
+.card .img.dev{background:#1b1b1b}
+.card .img.dev img{object-fit:contain;object-position:center}
 @media (max-width:640px){.cards{grid-template-columns:1fr}}
 
 /* ---------- footer ---------- */
@@ -366,10 +371,30 @@ footer h2{font-size:clamp(34px,5vw,44px)}
     <div class="wrap">
       <div class="head">
         <h2>Personal projects</h2>
-        <p class="intro">Things I've built because a community needed them.</p>
+        <p class="intro">Things I've built because a community, a household or I needed them.</p>
         <div class="mt48"><a class="btn" href="#contact">Talk to me <span aria-hidden="true">→</span></a></div>
       </div>
       <div class="cards">
+        <article class="card"><a class="img" href="annuaire-des-entreprises/"><img src="images/annuaire-des-entreprises-01.webp" width="2766" height="1654" loading="lazy" alt="L'Annuaire des entreprises du Québec: search filters and a sortable list of Montréal businesses"></a>
+          <div class="meta"><b>L'Annuaire des entreprises du Québec</b><span>Founder · 2026</span></div>
+          <p>Every active business in Québec, more than a million, searchable by sector, size, age and distance in one bilingual directory, instead of a dozen government spreadsheets.</p>
+          <div class="chips">Open data · Search and maps · About 30 visits a day</div>
+          <a class="more" href="annuaire-des-entreprises/">Read how it was built →</a> &nbsp; <a class="more" href="https://annuairedesentreprises.ca/" target="_blank" rel="noopener">Visit the site ↗</a></article>
+        <article class="card"><a class="img" href="tabarslak/"><img src="images/tabarslak-01.webp" width="2560" height="1426" loading="lazy" alt="Tabarslak! prototype battle screen: Camille faces a stubborn traffic cone"></a>
+          <div class="meta"><b>Tabarslak!</b><span>Creator · In development</span></div>
+          <p>A love letter to Montréal as a turn-based video game: a DJ sets out to bring the city's fading arts, culture and nightlife back to life, one neighbourhood at a time.</p>
+          <div class="chips">Game design · Bilingual · Production planning</div>
+          <a class="more" href="tabarslak/">Read about the project →</a> &nbsp; <a class="more" href="https://tabarslak.com/" target="_blank" rel="noopener">Visit the site ↗</a> &nbsp; <a class="more" href="https://www.instagram.com/tabarslak.game/" target="_blank" rel="noopener">Instagram ↗</a></article>
+        <article class="card"><a class="img dev" href="family-calendar/"><img src="images/calendar-app-01.webp" width="2192" height="1686" loading="lazy" alt="Family Calendar App month view on an iPad with colour-coded sample events"></a>
+          <div class="meta"><b>Family Calendar App</b><span>iPad · 2026</span></div>
+          <p>A wall-style iPad calendar that brings the family's Google and iCloud calendars into one colour-coded view, without the monthly fee of a smart wall calendar.</p>
+          <div class="chips">Product design · Calendar integrations · Personal use</div>
+          <a class="more" href="family-calendar/">See how it works →</a></article>
+        <article class="card"><a class="img dev" href="recipe-books/"><img src="images/recipes-app-01.webp" width="2312" height="1698" loading="lazy" alt="Personal Recipe Books App home screen on an iPad showing three cookbooks and 349 recipes"></a>
+          <div class="meta"><b>Personal Recipe Books App</b><span>iPad · 2026</span></div>
+          <p>Photograph the pages of cookbooks you own, then search every recipe in them by meal, ingredient, cooking time or book.</p>
+          <div class="chips">Product design · Search · Personal use</div>
+          <a class="more" href="recipe-books/">See how it works →</a></article>
         <article class="card"><a class="img" href="mon-petit-montreal/"><img src="images/mon-petit-montreal.webp" width="1200" height="629" loading="lazy" alt="Mon Petit Montréal map view showing events across Montréal with a list of today's featured events"></a>
           <div class="meta"><b>Mon Petit Montréal</b><span>Founder · 2026</span></div>
           <p>A bilingual event discovery platform for Montréal's arts, culture, nightlife and community scenes, surfacing groups you won't find on the big social platforms.</p>

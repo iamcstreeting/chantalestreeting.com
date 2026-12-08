@@ -94,3 +94,14 @@ footer .row a.u{text-decoration:underline;text-underline-offset:3px}
   .bar .spacer{display:none}
 }
 @media print{.bar,.cta,.next,.wordmark{display:none!important}body{padding:0}}
+
+/* added: typographic hero for projects without a screenshot, screenshot pairs, small notes */
+.shot.type{aspect-ratio:16/7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#000;color:#fff;border-color:#000}
+.shot.type b{font-weight:400;font-size:clamp(52px,11vw,132px);letter-spacing:-.055em;line-height:.9}
+.shot.type span{font-size:13px;color:#bdbdbd}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pair figure,.solo{margin:0}
+.pair img,.solo img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);background:var(--soft)}
+.pair figcaption,.solo figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+.note{max-width:640px;margin:0 auto;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:640px){.pair{grid-template-columns:1fr}}
