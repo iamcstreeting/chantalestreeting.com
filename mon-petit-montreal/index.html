@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag: loads only after the visitor allows analytics (see consent.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
+  gtag('js', new Date());
+</script>
+<script src="/consent.js" defer></script>
 <title>Mon Petit Montréal · Chantale Streeting</title>
 <meta name="description" content="How Chantale Streeting built Mon Petit Montréal, a bilingual, French-first map of what's on in Montréal, from product idea to daily data pipeline.">
 <link rel="canonical" href="https://chantalestreeting.com/mon-petit-montreal/">
@@ -13,7 +21,7 @@
 <meta property="og:image" content="https://chantalestreeting.com/images/mon-petit-montreal.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='9' cy='16' r='5'/%3E%3Ccircle cx='17' cy='16' r='6'/%3E%3Ccircle cx='25' cy='16' r='5'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../case-study.css">
+<link rel="stylesheet" href="../case-study.css?v=20261209">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -100,6 +108,8 @@
       <a class="btn light" href="mailto:hello@chantalestreeting.com">hello@chantalestreeting.com <span aria-hidden="true">→</span></a>
       <a class="u" href="https://www.linkedin.com/in/chantalestreeting" target="_blank" rel="noopener">LinkedIn</a>
       <span>Montréal, Québec</span>
+      <a class="u" href="../privacy/">Privacy</a>
+      <a class="u" href="../terms/">Terms</a>
     </div>
     <div class="wordmark" aria-hidden="true">Chantale Streeting</div>
   </div>

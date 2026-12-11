@@ -105,3 +105,17 @@ footer .row a.u{text-decoration:underline;text-underline-offset:3px}
 .pair figcaption,.solo figcaption{font-size:13px;color:var(--muted);margin-top:10px}
 .note{max-width:640px;margin:0 auto;text-align:center;color:var(--muted);font-size:14px}
 @media (max-width:640px){.pair{grid-template-columns:1fr}}
+
+/* legal pages */
+.legal{max-width:720px;margin:0 auto}
+.legal h2{font-size:24px;margin:48px 0 12px}
+.legal h3{font-size:16px;font-weight:600;letter-spacing:0;margin:24px 0 8px}
+.legal p,.legal li{color:#333}
+.legal p+p{margin-top:12px}
+.legal ul{padding-left:20px;margin:10px 0 0}
+.legal li{margin-bottom:6px}
+.legal a{text-underline-offset:3px}
+.legal table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
+.legal th,.legal td{text-align:left;vertical-align:top;border-top:1px solid var(--line);padding:10px 12px 10px 0}
+.legal th{font-weight:600}
+.updated{color:var(--muted);font-size:14px;text-align:center;margin-top:18px}
